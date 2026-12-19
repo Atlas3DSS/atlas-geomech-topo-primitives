@@ -1,0 +1,363 @@
+{
+  "elapsed_s": 4.77,
+  "experiment_id": "PVFT-GEOMECH-TOPO-PRIMITIVES-01",
+  "owner_prospective_prior": {
+    "directive": "assume nothing test everything plausible; log it all",
+    "gas_primitives": "skeptical ('monkey think gas like bullshit lol we should test everywhere')",
+    "tangent_to_flat_map": "predicts 'the tangent line to flat map will be like sheer faults'"
+  },
+  "primitives": {
+    "P1": {
+      "best_fixed_minimax": 0.61778,
+      "best_fixed_policy": "lam_1.0",
+      "delta_minimax_pp_cold": -4.13,
+      "delta_minimax_pp_online": -0.352,
+      "kill_gate": "Beat best fixed-lambda on minimax (fresh vs sticky) by >= +2.0 pp with 0 regime label",
+      "policies": {
+        "lam_0.0": {
+          "fresh_acc": 0.66611,
+          "mean_acc": 0.55778,
+          "minimax_acc": 0.44944,
+          "sticky_acc": 0.44944
+        },
+        "lam_0.25": {
+          "fresh_acc": 0.64833,
+          "mean_acc": 0.56981,
+          "minimax_acc": 0.4913,
+          "sticky_acc": 0.4913
+        },
+        "lam_0.5": {
+          "fresh_acc": 0.63167,
+          "mean_acc": 0.58315,
+          "minimax_acc": 0.53463,
+          "sticky_acc": 0.53463
+        },
+        "lam_0.75": {
+          "fresh_acc": 0.6237,
+          "mean_acc": 0.6012,
+          "minimax_acc": 0.5787,
+          "sticky_acc": 0.5787
+        },
+        "lam_1.0": {
+          "fresh_acc": 0.62667,
+          "mean_acc": 0.62222,
+          "minimax_acc": 0.61778,
+          "sticky_acc": 0.61778
+        },
+        "oracle_regime": {
+          "fresh_acc": 0.66574,
+          "mean_acc": 0.64176,
+          "minimax_acc": 0.61778,
+          "sticky_acc": 0.61778
+        },
+        "rsf_online": {
+          "fresh_acc": 0.6887,
+          "mean_acc": 0.65148,
+          "minimax_acc": 0.61426,
+          "sticky_acc": 0.61426
+        },
+        "rsf_single_episode_cold": {
+          "fresh_acc": 0.72093,
+          "mean_acc": 0.6487,
+          "minimax_acc": 0.57648,
+          "sticky_acc": 0.57648
+        }
+      },
+      "primitive": "P1_RSF_DIETERICH_RUINA",
+      "rsf_online_minimax": 0.61426,
+      "verdict": "FALSIFIED"
+    },
+    "P2": {
+      "best_terzaghi": {
+        "early_kill_auc": 0.364969,
+        "free_kills": 21,
+        "gamma": 0.01,
+        "n_probes": 27
+      },
+      "gain_over_best_baseline_auc": -0.129823,
+      "gamma_sweep": {
+        "gamma_0.01": {
+          "early_kill_auc": 0.364969,
+          "free_kills": 21,
+          "n_probes": 27
+        },
+        "gamma_0.05": {
+          "early_kill_auc": 0.19424,
+          "free_kills": 14,
+          "n_probes": 34
+        },
+        "gamma_0.1": {
+          "early_kill_auc": 0.17803,
+          "free_kills": 15,
+          "n_probes": 33
+        },
+        "gamma_0.25": {
+          "early_kill_auc": 0.150463,
+          "free_kills": 12,
+          "n_probes": 36
+        },
+        "gamma_0.5": {
+          "early_kill_auc": 0.113426,
+          "free_kills": 12,
+          "n_probes": 36
+        },
+        "gamma_1.0": {
+          "early_kill_auc": 0.113426,
+          "free_kills": 12,
+          "n_probes": 36
+        }
+      },
+      "kill_gate": "Beat max(pure w=2 Corona, pure residual degree) early_kill_auc by >= +0.010",
+      "owner_prior": "skeptical ('gas like bullshit')",
+      "primitive": "P2_GAS_PORE_TERZAGHI_BIOT",
+      "pure_corona_w2": {
+        "early_kill_auc": 0.494792,
+        "free_kills": 28,
+        "n_probes": 20
+      },
+      "pure_residual_degree": {
+        "early_kill_auc": 0.485746,
+        "free_kills": 29,
+        "n_probes": 19
+      },
+      "verdict": "FALSIFIED"
+    },
+    "P3": {
+      "by_fp_rate": {
+        "fp_10pct": {
+          "cook_gordon_false_kills": 4.55,
+          "cook_gordon_true_kills": 17.5,
+          "false_kill_reduction_frac": 0.6987,
+          "global_false_kills": 15.1,
+          "global_true_kills": 12,
+          "mean_airlock_1bit_checks": 32.27,
+          "mean_spurious_caught_at_seam": 17.45,
+          "true_kill_retention_frac": 1.4583
+        },
+        "fp_20pct": {
+          "cook_gordon_false_kills": 7.725,
+          "cook_gordon_true_kills": 16.875,
+          "false_kill_reduction_frac": 0.6227,
+          "global_false_kills": 20.475,
+          "global_true_kills": 11.275,
+          "mean_airlock_1bit_checks": 44.2,
+          "mean_spurious_caught_at_seam": 28.48,
+          "true_kill_retention_frac": 1.4967
+        },
+        "fp_5pct": {
+          "cook_gordon_false_kills": 2.2,
+          "cook_gordon_true_kills": 19.175,
+          "false_kill_reduction_frac": 0.7535,
+          "global_false_kills": 8.925,
+          "global_true_kills": 15.975,
+          "mean_airlock_1bit_checks": 24.38,
+          "mean_spurious_caught_at_seam": 8.82,
+          "true_kill_retention_frac": 1.2003
+        }
+      },
+      "kill_gate": "At 10% FP injection, cut false kills >= 50% while keeping >= 80% true kills",
+      "primitive": "P3_COOK_GORDON_MODULAR_AIRLOCK",
+      "verdict": "SURVIVED"
+    },
+    "P4": {
+      "arms": {
+        "A_canon_w2": {
+          "arm": "A_canon_w2",
+          "corona_beats_dynamic_rdeg": false,
+          "corona_beats_random": true,
+          "corona_beats_static_hub": true,
+          "corona_max_w2": {
+            "early_kill_auc": 0.586806,
+            "free_kills": 30,
+            "n_probes": 18,
+            "probes_to_50pct": 1
+          },
+          "dynamic_residual_degree": {
+            "early_kill_auc": 0.589461,
+            "free_kills": 31,
+            "n_probes": 17,
+            "probes_to_50pct": 1
+          },
+          "random_mean": {
+            "early_kill_auc": 0.286449,
+            "free_kills": 20,
+            "probes_to_50pct": 7.83
+          },
+          "static_max_degree_hub": {
+            "early_kill_auc": 0.572917,
+            "free_kills": 30,
+            "probes_to_50pct": 1
+          }
+        },
+        "A_canon_w3": {
+          "arm": "A_canon_w3",
+          "corona_beats_dynamic_rdeg": true,
+          "corona_beats_random": true,
+          "corona_beats_static_hub": true,
+          "corona_max_w2": {
+            "early_kill_auc": 0.494792,
+            "free_kills": 28,
+            "n_probes": 20,
+            "probes_to_50pct": 3
+          },
+          "dynamic_residual_degree": {
+            "early_kill_auc": 0.485746,
+            "free_kills": 29,
+            "n_probes": 19,
+            "probes_to_50pct": 3
+          },
+          "random_mean": {
+            "early_kill_auc": 0.194877,
+            "free_kills": 17.475,
+            "probes_to_50pct": 15
+          },
+          "static_max_degree_hub": {
+            "early_kill_auc": 0.448413,
+            "free_kills": 27,
+            "probes_to_50pct": 3
+          }
+        },
+        "B_unsup_w3": {
+          "arm": "B_unsup_w3",
+          "corona_beats_dynamic_rdeg": true,
+          "corona_beats_random": true,
+          "corona_beats_static_hub": true,
+          "corona_max_w2": {
+            "early_kill_auc": 0.280594,
+            "free_kills": 47,
+            "n_probes": 73,
+            "probes_to_50pct": 17
+          },
+          "dynamic_residual_degree": {
+            "early_kill_auc": 0.196479,
+            "free_kills": 49,
+            "n_probes": 71,
+            "probes_to_50pct": 42
+          },
+          "random_mean": {
+            "early_kill_auc": 0.091206,
+            "free_kills": 30.325,
+            "probes_to_50pct": 60.4
+          },
+          "static_max_degree_hub": {
+            "early_kill_auc": 0.162073,
+            "free_kills": 42,
+            "probes_to_50pct": 47
+          }
+        }
+      },
+      "kill_gate": "Beat BOTH Random AND Static Max-Degree Hub on early_kill_auc across BOTH A_canon_w3 & B_unsup_w3",
+      "primitive": "P4_CORONA_MAX_W2_SCHEDULER",
+      "verdict": "SURVIVED"
+    },
+    "P5": {
+      "deg_bin_stratified_null_mean_hits": 133.83,
+      "deg_bin_stratified_null_sd": 9.126,
+      "deg_prod_matched_k_hits": 118,
+      "deg_prod_matched_k_rate": 0.037236,
+      "hollow_h1_hit_rate": 0.040076,
+      "hollow_h1_hits": 127,
+      "kill_gate": "Unfilled Pre-EXP9 H1 cycles predict unseen EXP9 3-way seams better than random AND degree-matched triples (p<0.05)",
+      "lift_over_random": 0.964,
+      "n_exp9_novel_triples": 609,
+      "n_hollow_h1_cycles": 3169,
+      "n_unpopped_triples_total": 11574,
+      "p_vs_deg_matched_null": 0.801,
+      "primitive": "P5_H1_HOMOLOGY_UNFILLED_CYCLES",
+      "random_unpopped_hit_rate": 0.041559,
+      "top100_deg_prod_hits": 4,
+      "top100_h1_hits": 7,
+      "verdict": "FALSIFIED",
+      "z_vs_deg_matched_null": -0.748
+    },
+    "P6": {
+      "compression_ratio": 5.18,
+      "exact_unit_prop_retention": 1.0,
+      "n_edges_minimal_antichain": 111,
+      "n_edges_original": 575,
+      "null_flat2_var_mean": 0.076534,
+      "null_shear_contrast_mean": 0.024765,
+      "null_shear_contrast_sd": 0.029915,
+      "owner_prediction": "the tangent line to flat map will be like sheer faults",
+      "p_shear_contrast_ge_null": 0.82178,
+      "primitive_6a": "P6A_SPERNER_MINIMAL_ANTICHAIN_CORE",
+      "primitive_6b": "P6B_OWNER_TANGENT_FLATMAP_SHEAR_FAULTS",
+      "real_shear": {
+        "flat2_var_explained": 0.112803,
+        "mean_inter_cos_hi": 0.114144,
+        "mean_inter_layer_shear": 0.608969,
+        "mean_intra_cos_hi": 0.158712,
+        "mean_intra_layer_shear": 0.618647,
+        "shear_contrast_inter_minus_intra": -0.009678
+      },
+      "shear_verdict": "FALSIFIED",
+      "sperner_verdict": "SURVIVED",
+      "z_flat2_var": 21.389,
+      "z_shear_contrast_inter_vs_intra": -1.151
+    },
+    "P7": {
+      "kill_gate": "Beat trivial constant max-inflight caps (cap=6, cap=12) on false reconciliations under non-stationary latency spikes",
+      "note": "In stationary latency, Deborah reduces identically to a constant queue cap; only non-stationary verifier latency distinguishes adaptive Little's-Law/Deborah throttling from a fixed cap.",
+      "owner_prior": "skeptical ('gas like bullshit')",
+      "primitive": "P7_DEBORAH_GAS_THROTTLE",
+      "results": {
+        "nonstationary_spike": {
+          "cap_12": {
+            "false_reconciles": 137,
+            "throttled": 699,
+            "verified": 139
+          },
+          "cap_6": {
+            "false_reconciles": 50,
+            "throttled": 654,
+            "verified": 190
+          },
+          "deborah_adaptive": {
+            "false_reconciles": 0,
+            "throttled": 608,
+            "verified": 238
+          },
+          "unthrottled": {
+            "false_reconciles": 836,
+            "throttled": 0,
+            "verified": 114
+          }
+        },
+        "stationary": {
+          "cap_12": {
+            "false_reconciles": 396,
+            "throttled": 440,
+            "verified": 398
+          },
+          "cap_6": {
+            "false_reconciles": 0,
+            "throttled": 446,
+            "verified": 398
+          },
+          "deborah_adaptive": {
+            "false_reconciles": 0,
+            "throttled": 447,
+            "verified": 398
+          },
+          "unthrottled": {
+            "false_reconciles": 836,
+            "throttled": 0,
+            "verified": 398
+          }
+        }
+      },
+      "verdict": "SURVIVED"
+    }
+  },
+  "schema_version": "pvft-geomech-topo-primitives-report/v1",
+  "scorecard": {
+    "P1_RSF_DIETERICH_RUINA": "FALSIFIED",
+    "P2_GAS_PORE_TERZAGHI_BIOT": "FALSIFIED",
+    "P3_COOK_GORDON_MODULAR_AIRLOCK": "SURVIVED",
+    "P4_CORONA_MAX_W2_SCHEDULER": "SURVIVED",
+    "P5_H1_HOMOLOGY_UNFILLED_CYCLES": "FALSIFIED",
+    "P6A_SPERNER_MINIMAL_ANTICHAIN_CORE": "SURVIVED",
+    "P6B_OWNER_TANGENT_FLATMAP_SHEAR_FAULTS": "FALSIFIED",
+    "P7_DEBORAH_GAS_THROTTLE": "SURVIVED"
+  }
+}
