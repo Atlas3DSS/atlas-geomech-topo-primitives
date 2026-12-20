@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-geomech-topo-primitives"
+version = "0.1.0"
+description = "Pre-registered falsification suite for 8 geomechanics, topology, and order-theory primitives on the Atlas nogood hypergraph."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Atlas 3D Support Solutions" },
+]
+dependencies = [
+    "numpy>=1.24,<3",
+]
+
+[project.scripts]
+geomech-topo-primitives = "geomech_topo_primitives:main"
+
+[tool.setuptools]
+py-modules = ["geomech_topo_primitives"]

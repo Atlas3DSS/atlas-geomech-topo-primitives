@@ -1,0 +1,5 @@
+# Runtime dependencies for atlas-geomech-topo-primitives
+# Requires Python >= 3.10.
+# Sibling repo Atlas3DSS/atlas-nogood-hypergraph must be present at
+# ../atlas-nogood-hypergraph (providing nogood_hypergraph_slip).
+numpy>=1.24,<3
